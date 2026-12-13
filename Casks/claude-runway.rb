@@ -5,27 +5,27 @@ cask "claude-runway" do
   on_macos do
     on_arm do
       sha256 "c2676db313909f003c48599053510441db529152af2fed940dd7f282340bc8c5"
-      url "https://github.com/tenex-hq/claude-runway/releases/download/v#{version}/claude-runway_#{version}_darwin_arm64.tar.gz"
+      url "https://github.com/bissig-grasso/claude-runway/releases/download/v#{version}/claude-runway_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
       sha256 "85a7a629ad6a5ab85611314a4344cef8608bec9f826473f5471ed6fc3824ba7a"
-      url "https://github.com/tenex-hq/claude-runway/releases/download/v#{version}/claude-runway_#{version}_darwin_amd64.tar.gz"
+      url "https://github.com/bissig-grasso/claude-runway/releases/download/v#{version}/claude-runway_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
       sha256 "85ddcf3705c8d5280c8fc4b359823ba89b4803336a01a8c50494791e0b2396ea"
-      url "https://github.com/tenex-hq/claude-runway/releases/download/v#{version}/claude-runway_#{version}_linux_arm64.tar.gz"
+      url "https://github.com/bissig-grasso/claude-runway/releases/download/v#{version}/claude-runway_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
       sha256 "e2bf9905ee6a13288d0fd9e161d1dce6a53094ac3658bd2c04822fa7214c3988"
-      url "https://github.com/tenex-hq/claude-runway/releases/download/v#{version}/claude-runway_#{version}_linux_amd64.tar.gz"
+      url "https://github.com/bissig-grasso/claude-runway/releases/download/v#{version}/claude-runway_#{version}_linux_amd64.tar.gz"
     end
   end
 
   name "claude-runway"
   desc "How much of your Claude subscription allowance is left, and whether it will last to the reset"
-  homepage "https://github.com/tenex-hq/claude-runway"
+  homepage "https://github.com/bissig-grasso/claude-runway"
 
   livecheck do
     skip "Auto-generated on release."
